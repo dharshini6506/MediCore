@@ -1,0 +1,6753 @@
+[
+ {
+  "patient_id": 226,
+  "department": "Cardiology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "result": "107.2",
+  "numeric_result": 107.2,
+  "unit": "mmHg",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "follow-up",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 108,
+  "department": "General Medicine",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-29T00:00:00Z"
+  },
+  "result": "222.5",
+  "numeric_result": 222.5,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 64,
+  "department": "Pediatrics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-07-14T00:00:00Z"
+  },
+  "result": "180.3",
+  "numeric_result": 180.3,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 119,
+  "department": "Orthopedics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-10-04T00:00:00Z"
+  },
+  "result": "156.1",
+  "numeric_result": 156.1,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "urgent",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 174,
+  "department": "General Medicine",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-23T00:00:00Z"
+  },
+  "result": "29.9",
+  "numeric_result": 29.9,
+  "unit": "ng/mL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "repeat",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 269,
+  "department": "Cardiology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-17T00:00:00Z"
+  },
+  "result": "12.0",
+  "numeric_result": 12.0,
+  "unit": "g/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "follow-up",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 146,
+  "department": "General Medicine",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-04T00:00:00Z"
+  },
+  "result": "44.3",
+  "numeric_result": 44.3,
+  "unit": "ng/mL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "repeat",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 149,
+  "department": "General Medicine",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-04T00:00:00Z"
+  },
+  "result": "95.4",
+  "numeric_result": 95.4,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 290,
+  "department": "Pediatrics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-18T00:00:00Z"
+  },
+  "result": "12.0",
+  "numeric_result": 12.0,
+  "unit": "g/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 290,
+  "department": "Cardiology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-25T00:00:00Z"
+  },
+  "result": "219.3",
+  "numeric_result": 219.3,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "routine",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 214,
+  "department": "General Medicine",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-17T00:00:00Z"
+  },
+  "result": "49.3",
+  "numeric_result": 49.3,
+  "unit": "ng/mL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 121,
+  "department": "General Medicine",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-08-03T00:00:00Z"
+  },
+  "result": "155.9",
+  "numeric_result": 155.9,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "urgent",
+   "follow-up"
+  ],
+  "reviewed_by": "Revathi Pillai"
+ },
+ {
+  "patient_id": 126,
+  "department": "Dermatology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-11T00:00:00Z"
+  },
+  "result": "49.5",
+  "numeric_result": 49.5,
+  "unit": "ng/mL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 46,
+  "department": "Orthopedics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-10T00:00:00Z"
+  },
+  "result": "154.5",
+  "numeric_result": 154.5,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "follow-up",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 154,
+  "department": "General Medicine",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-09-01T00:00:00Z"
+  },
+  "result": "123.2",
+  "numeric_result": 123.2,
+  "unit": "mmHg",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 157,
+  "department": "Neurology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-08-15T00:00:00Z"
+  },
+  "result": "167.1",
+  "numeric_result": 167.1,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "repeat",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 218,
+  "department": "Orthopedics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-03T00:00:00Z"
+  },
+  "result": "33.8",
+  "numeric_result": 33.8,
+  "unit": "ng/mL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "routine",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 248,
+  "department": "Pediatrics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-02T00:00:00Z"
+  },
+  "result": "115.6",
+  "numeric_result": 115.6,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "routine",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 299,
+  "department": "Dermatology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-09T00:00:00Z"
+  },
+  "result": "220.6",
+  "numeric_result": 220.6,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "routine"
+  ],
+  "reviewed_by": "Revathi Pillai"
+ },
+ {
+  "patient_id": 56,
+  "department": "Pediatrics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-09-30T00:00:00Z"
+  },
+  "result": "12.4",
+  "numeric_result": 12.4,
+  "unit": "g/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "urgent",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 122,
+  "department": "Dermatology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-26T00:00:00Z"
+  },
+  "result": "75.8",
+  "numeric_result": 75.8,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 24,
+  "department": "Pediatrics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-17T00:00:00Z"
+  },
+  "result": "45.6",
+  "numeric_result": 45.6,
+  "unit": "ng/mL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "fasting",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 167,
+  "department": "Pediatrics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-31T00:00:00Z"
+  },
+  "result": "164.2",
+  "numeric_result": 164.2,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "follow-up",
+   "urgent"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 165,
+  "department": "Pediatrics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-08-14T00:00:00Z"
+  },
+  "result": "14.3",
+  "numeric_result": 14.3,
+  "unit": "g/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 183,
+  "department": "Pediatrics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-10-19T00:00:00Z"
+  },
+  "result": "1.5",
+  "numeric_result": 1.5,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 81,
+  "department": "Neurology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-11T00:00:00Z"
+  },
+  "result": "0.9",
+  "numeric_result": 0.9,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "follow-up",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 142,
+  "department": "General Medicine",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-22T00:00:00Z"
+  },
+  "result": "46.4",
+  "numeric_result": 46.4,
+  "unit": "ng/mL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "follow-up",
+   "urgent"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 216,
+  "department": "Dermatology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-12T00:00:00Z"
+  },
+  "result": "82.8",
+  "numeric_result": 82.8,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 34,
+  "department": "Pediatrics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-02T00:00:00Z"
+  },
+  "result": "1.6",
+  "numeric_result": 1.6,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 90,
+  "department": "Pediatrics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-06T00:00:00Z"
+  },
+  "result": "132.0",
+  "numeric_result": 132.0,
+  "unit": "mmHg",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 22,
+  "department": "General Medicine",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-02T00:00:00Z"
+  },
+  "result": "35.8",
+  "numeric_result": 35.8,
+  "unit": "ng/mL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 282,
+  "department": "Neurology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-08-31T00:00:00Z"
+  },
+  "result": "202.7",
+  "numeric_result": 202.7,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "follow-up",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 165,
+  "department": "Neurology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-16T00:00:00Z"
+  },
+  "result": "17.4",
+  "numeric_result": 17.4,
+  "unit": "ng/mL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 69,
+  "department": "Cardiology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-05T00:00:00Z"
+  },
+  "result": "46.4",
+  "numeric_result": 46.4,
+  "unit": "ng/mL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 260,
+  "department": "Orthopedics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-13T00:00:00Z"
+  },
+  "result": "137.6",
+  "numeric_result": 137.6,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "follow-up",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 198,
+  "department": "Cardiology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-01T00:00:00Z"
+  },
+  "result": "12.4",
+  "numeric_result": 12.4,
+  "unit": "g/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "fasting",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 79,
+  "department": "Orthopedics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-14T00:00:00Z"
+  },
+  "result": "36.5",
+  "numeric_result": 36.5,
+  "unit": "ng/mL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "follow-up"
+  ],
+  "fasting": false,
+  "reviewed_by": "Arun Kumar"
+ },
+ {
+  "patient_id": 224,
+  "department": "Dermatology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-08-27T00:00:00Z"
+  },
+  "result": "159.2",
+  "numeric_result": 159.2,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 135,
+  "department": "Orthopedics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-23T00:00:00Z"
+  },
+  "result": "45.3",
+  "numeric_result": 45.3,
+  "unit": "ng/mL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "routine"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 202,
+  "department": "Dermatology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-22T00:00:00Z"
+  },
+  "result": "116.4",
+  "numeric_result": 116.4,
+  "unit": "mmHg",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 107,
+  "department": "Cardiology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-26T00:00:00Z"
+  },
+  "result": "1.9",
+  "numeric_result": 1.9,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "urgent",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 66,
+  "department": "Orthopedics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-25T00:00:00Z"
+  },
+  "result": "235.6",
+  "numeric_result": 235.6,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "fasting",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 291,
+  "department": "General Medicine",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-25T00:00:00Z"
+  },
+  "result": "141.7",
+  "numeric_result": 141.7,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 139,
+  "department": "Neurology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-31T00:00:00Z"
+  },
+  "result": "124.5",
+  "numeric_result": 124.5,
+  "unit": "mmHg",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "urgent"
+  ],
+  "reviewed_by": "Suresh Babu"
+ },
+ {
+  "patient_id": 72,
+  "department": "General Medicine",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-08T00:00:00Z"
+  },
+  "result": "11.5",
+  "numeric_result": 11.5,
+  "unit": "g/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "repeat",
+   "routine"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 117,
+  "department": "Cardiology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-19T00:00:00Z"
+  },
+  "result": "57.6",
+  "numeric_result": 57.6,
+  "unit": "ng/mL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "routine",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 47,
+  "department": "Pediatrics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-02T00:00:00Z"
+  },
+  "result": "163.7",
+  "numeric_result": 163.7,
+  "unit": "mmHg",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "urgent",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 168,
+  "department": "Orthopedics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-12T00:00:00Z"
+  },
+  "result": "1.3",
+  "numeric_result": 1.3,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 218,
+  "department": "General Medicine",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-08-17T00:00:00Z"
+  },
+  "result": "83.8",
+  "numeric_result": 83.8,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "repeat",
+   "follow-up"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 233,
+  "department": "Dermatology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-21T00:00:00Z"
+  },
+  "result": "11.2",
+  "numeric_result": 11.2,
+  "unit": "g/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "routine"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 158,
+  "department": "Cardiology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-08-03T00:00:00Z"
+  },
+  "result": "9.2",
+  "numeric_result": 9.2,
+  "unit": "g/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "routine",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 143,
+  "department": "Pediatrics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-15T00:00:00Z"
+  },
+  "result": "12.0",
+  "numeric_result": 12.0,
+  "unit": "g/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 155,
+  "department": "Neurology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-05T00:00:00Z"
+  },
+  "result": "14.5",
+  "numeric_result": 14.5,
+  "unit": "g/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 107,
+  "department": "Orthopedics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-19T00:00:00Z"
+  },
+  "result": "20.4",
+  "numeric_result": 20.4,
+  "unit": "ng/mL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 79,
+  "department": "Neurology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-22T00:00:00Z"
+  },
+  "result": "13.5",
+  "numeric_result": 13.5,
+  "unit": "g/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "urgent",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 119,
+  "department": "Neurology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-07-17T00:00:00Z"
+  },
+  "result": "213.9",
+  "numeric_result": 213.9,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 132,
+  "department": "Dermatology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-11T00:00:00Z"
+  },
+  "result": "42.1",
+  "numeric_result": 42.1,
+  "unit": "ng/mL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 185,
+  "department": "General Medicine",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-19T00:00:00Z"
+  },
+  "result": "101.2",
+  "numeric_result": 101.2,
+  "unit": "mmHg",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "urgent",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 136,
+  "department": "Orthopedics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-09-27T00:00:00Z"
+  },
+  "result": "8.8",
+  "numeric_result": 8.8,
+  "unit": "g/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 248,
+  "department": "Dermatology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-08-07T00:00:00Z"
+  },
+  "result": "105.6",
+  "numeric_result": 105.6,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "routine",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 270,
+  "department": "Pediatrics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-07-27T00:00:00Z"
+  },
+  "result": "224.4",
+  "numeric_result": 224.4,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "repeat"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 242,
+  "department": "General Medicine",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-16T00:00:00Z"
+  },
+  "result": "1.9",
+  "numeric_result": 1.9,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "follow-up"
+  ],
+  "reviewed_by": "Kavitha Rao"
+ },
+ {
+  "patient_id": 116,
+  "department": "Dermatology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-13T00:00:00Z"
+  },
+  "result": "135.7",
+  "numeric_result": 135.7,
+  "unit": "mmHg",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "urgent",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 156,
+  "department": "General Medicine",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-07-17T00:00:00Z"
+  },
+  "result": "131.5",
+  "numeric_result": 131.5,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "repeat",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 173,
+  "department": "Pediatrics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-21T00:00:00Z"
+  },
+  "result": "32.9",
+  "numeric_result": 32.9,
+  "unit": "ng/mL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "fasting",
+   "repeat"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 256,
+  "department": "Pediatrics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-09-12T00:00:00Z"
+  },
+  "result": "36.6",
+  "numeric_result": 36.6,
+  "unit": "ng/mL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 250,
+  "department": "Dermatology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-12T00:00:00Z"
+  },
+  "result": "10.0",
+  "numeric_result": 10.0,
+  "unit": "ng/mL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "urgent"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 169,
+  "department": "Cardiology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-20T00:00:00Z"
+  },
+  "result": "105.8",
+  "numeric_result": 105.8,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 260,
+  "department": "General Medicine",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-08-23T00:00:00Z"
+  },
+  "result": "12.8",
+  "numeric_result": 12.8,
+  "unit": "g/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "repeat",
+   "urgent"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 197,
+  "department": "Neurology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-04T00:00:00Z"
+  },
+  "result": "183.9",
+  "numeric_result": 183.9,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "routine",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 21,
+  "department": "General Medicine",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-28T00:00:00Z"
+  },
+  "result": "75.9",
+  "numeric_result": 75.9,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 61,
+  "department": "Neurology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-29T00:00:00Z"
+  },
+  "result": "11.0",
+  "numeric_result": 11.0,
+  "unit": "g/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 91,
+  "department": "Cardiology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-10-10T00:00:00Z"
+  },
+  "result": "0.8",
+  "numeric_result": 0.8,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 231,
+  "department": "Pediatrics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-04T00:00:00Z"
+  },
+  "result": "115.0",
+  "numeric_result": 115.0,
+  "unit": "mmHg",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "fasting",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 120,
+  "department": "Neurology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-05T00:00:00Z"
+  },
+  "result": "100.7",
+  "numeric_result": 100.7,
+  "unit": "mmHg",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "follow-up",
+   "fasting"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 192,
+  "department": "Cardiology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-08T00:00:00Z"
+  },
+  "result": "1.7",
+  "numeric_result": 1.7,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "repeat",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 162,
+  "department": "Cardiology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-08-05T00:00:00Z"
+  },
+  "result": "123.3",
+  "numeric_result": 123.3,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 213,
+  "department": "Dermatology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-02T00:00:00Z"
+  },
+  "result": "171.0",
+  "numeric_result": 171.0,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "repeat",
+   "follow-up"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 218,
+  "department": "General Medicine",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-13T00:00:00Z"
+  },
+  "result": "13.7",
+  "numeric_result": 13.7,
+  "unit": "g/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "repeat",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 37,
+  "department": "Cardiology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-28T00:00:00Z"
+  },
+  "result": "58.0",
+  "numeric_result": 58.0,
+  "unit": "ng/mL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "repeat",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 170,
+  "department": "Cardiology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-29T00:00:00Z"
+  },
+  "result": "26.3",
+  "numeric_result": 26.3,
+  "unit": "ng/mL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 153,
+  "department": "Dermatology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-09-09T00:00:00Z"
+  },
+  "result": "11.5",
+  "numeric_result": 11.5,
+  "unit": "g/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "fasting",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 212,
+  "department": "General Medicine",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-09-08T00:00:00Z"
+  },
+  "result": "116.5",
+  "numeric_result": 116.5,
+  "unit": "mmHg",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "routine",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 87,
+  "department": "Neurology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-21T00:00:00Z"
+  },
+  "result": "122.3",
+  "numeric_result": 122.3,
+  "unit": "mmHg",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "fasting": false,
+  "reviewed_by": "Anitha Reddy"
+ },
+ {
+  "patient_id": 94,
+  "department": "Orthopedics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-06T00:00:00Z"
+  },
+  "result": "160.2",
+  "numeric_result": 160.2,
+  "unit": "mmHg",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "fasting",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 110,
+  "department": "Pediatrics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-08T00:00:00Z"
+  },
+  "result": "10.9",
+  "numeric_result": 10.9,
+  "unit": "g/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "routine",
+   "follow-up"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 147,
+  "department": "Orthopedics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-08-19T00:00:00Z"
+  },
+  "result": "160.5",
+  "numeric_result": 160.5,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "follow-up"
+  ],
+  "reviewed_by": "Farhan Sheikh"
+ },
+ {
+  "patient_id": 134,
+  "department": "Pediatrics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-20T00:00:00Z"
+  },
+  "result": "184.5",
+  "numeric_result": 184.5,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "fasting",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 79,
+  "department": "Neurology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-08T00:00:00Z"
+  },
+  "result": "11.8",
+  "numeric_result": 11.8,
+  "unit": "g/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "urgent",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 69,
+  "department": "General Medicine",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-16T00:00:00Z"
+  },
+  "result": "47.1",
+  "numeric_result": 47.1,
+  "unit": "ng/mL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "follow-up",
+   "routine"
+  ],
+  "fasting": false,
+  "reviewed_by": "Anitha Reddy"
+ },
+ {
+  "patient_id": 120,
+  "department": "Pediatrics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-02T00:00:00Z"
+  },
+  "result": "157.1",
+  "numeric_result": 157.1,
+  "unit": "mmHg",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "urgent",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 183,
+  "department": "Neurology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-28T00:00:00Z"
+  },
+  "result": "140.2",
+  "numeric_result": 140.2,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "urgent"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 65,
+  "department": "Dermatology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-08-17T00:00:00Z"
+  },
+  "result": "14.8",
+  "numeric_result": 14.8,
+  "unit": "g/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "follow-up",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 67,
+  "department": "Neurology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-10T00:00:00Z"
+  },
+  "result": "10.0",
+  "numeric_result": 10.0,
+  "unit": "ng/mL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 229,
+  "department": "Orthopedics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-25T00:00:00Z"
+  },
+  "result": "100.8",
+  "numeric_result": 100.8,
+  "unit": "mmHg",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 156,
+  "department": "Cardiology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-10-18T00:00:00Z"
+  },
+  "result": "0.6",
+  "numeric_result": 0.6,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "repeat",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 28,
+  "department": "General Medicine",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-10-12T00:00:00Z"
+  },
+  "result": "135.8",
+  "numeric_result": 135.8,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 234,
+  "department": "Orthopedics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-07-05T00:00:00Z"
+  },
+  "result": "173.7",
+  "numeric_result": 173.7,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 120,
+  "department": "Cardiology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-03T00:00:00Z"
+  },
+  "result": "1.7",
+  "numeric_result": 1.7,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 283,
+  "department": "Dermatology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-09-17T00:00:00Z"
+  },
+  "result": "12.8",
+  "numeric_result": 12.8,
+  "unit": "g/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 140,
+  "department": "Cardiology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-17T00:00:00Z"
+  },
+  "result": "132.2",
+  "numeric_result": 132.2,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "follow-up",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 77,
+  "department": "Pediatrics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-13T00:00:00Z"
+  },
+  "result": "8.6",
+  "numeric_result": 8.6,
+  "unit": "g/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "repeat",
+   "urgent"
+  ],
+  "fasting": true,
+  "reviewed_by": "Karthik Subramanian"
+ },
+ {
+  "patient_id": 163,
+  "department": "Cardiology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-06T00:00:00Z"
+  },
+  "result": "12.6",
+  "numeric_result": 12.6,
+  "unit": "ng/mL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "follow-up",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 21,
+  "department": "General Medicine",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-14T00:00:00Z"
+  },
+  "result": "0.7",
+  "numeric_result": 0.7,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "repeat",
+   "follow-up"
+  ],
+  "reviewed_by": "Kavitha Rao"
+ },
+ {
+  "patient_id": 103,
+  "department": "Pediatrics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-10-24T00:00:00Z"
+  },
+  "result": "1.7",
+  "numeric_result": 1.7,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 291,
+  "department": "General Medicine",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-14T00:00:00Z"
+  },
+  "result": "252.6",
+  "numeric_result": 252.6,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "fasting",
+   "follow-up"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 52,
+  "department": "Orthopedics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-07T00:00:00Z"
+  },
+  "result": "13.2",
+  "numeric_result": 13.2,
+  "unit": "ng/mL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 243,
+  "department": "Cardiology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-08T00:00:00Z"
+  },
+  "result": "15.0",
+  "numeric_result": 15.0,
+  "unit": "g/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "follow-up"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 93,
+  "department": "Orthopedics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-04T00:00:00Z"
+  },
+  "result": "153.8",
+  "numeric_result": 153.8,
+  "unit": "mmHg",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 141,
+  "department": "Dermatology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-10T00:00:00Z"
+  },
+  "result": "236.1",
+  "numeric_result": 236.1,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "repeat",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 290,
+  "department": "Neurology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-29T00:00:00Z"
+  },
+  "result": "1.4",
+  "numeric_result": 1.4,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 200,
+  "department": "General Medicine",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-12T00:00:00Z"
+  },
+  "result": "85.5",
+  "numeric_result": 85.5,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 175,
+  "department": "Neurology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-08-05T00:00:00Z"
+  },
+  "result": "173.6",
+  "numeric_result": 173.6,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "urgent",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 182,
+  "department": "Cardiology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-28T00:00:00Z"
+  },
+  "result": "146.1",
+  "numeric_result": 146.1,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "urgent"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 94,
+  "department": "Pediatrics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-11T00:00:00Z"
+  },
+  "result": "164.3",
+  "numeric_result": 164.3,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 31,
+  "department": "Orthopedics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-25T00:00:00Z"
+  },
+  "result": "102.4",
+  "numeric_result": 102.4,
+  "unit": "mmHg",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "urgent",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 116,
+  "department": "Orthopedics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-29T00:00:00Z"
+  },
+  "result": "40.9",
+  "numeric_result": 40.9,
+  "unit": "ng/mL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 195,
+  "department": "Cardiology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-08-05T00:00:00Z"
+  },
+  "result": "103.6",
+  "numeric_result": 103.6,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "repeat",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 267,
+  "department": "Dermatology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-22T00:00:00Z"
+  },
+  "result": "1.9",
+  "numeric_result": 1.9,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "routine",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 235,
+  "department": "Dermatology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-16T00:00:00Z"
+  },
+  "result": "166.6",
+  "numeric_result": 166.6,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "follow-up"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 195,
+  "department": "Cardiology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-09-06T00:00:00Z"
+  },
+  "result": "30.0",
+  "numeric_result": 30.0,
+  "unit": "ng/mL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "fasting",
+   "urgent"
+  ],
+  "reviewed_by": "Naveen Chandran"
+ },
+ {
+  "patient_id": 260,
+  "department": "General Medicine",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-17T00:00:00Z"
+  },
+  "result": "156.5",
+  "numeric_result": 156.5,
+  "unit": "mmHg",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 40,
+  "department": "Neurology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-07T00:00:00Z"
+  },
+  "result": "37.0",
+  "numeric_result": 37.0,
+  "unit": "ng/mL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 69,
+  "department": "Dermatology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-04T00:00:00Z"
+  },
+  "result": "1.8",
+  "numeric_result": 1.8,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "follow-up",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 130,
+  "department": "Neurology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-10-16T00:00:00Z"
+  },
+  "result": "1.6",
+  "numeric_result": 1.6,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "routine"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 196,
+  "department": "Orthopedics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-09-02T00:00:00Z"
+  },
+  "result": "9.7",
+  "numeric_result": 9.7,
+  "unit": "g/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "routine",
+   "urgent"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 276,
+  "department": "General Medicine",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-13T00:00:00Z"
+  },
+  "result": "29.5",
+  "numeric_result": 29.5,
+  "unit": "ng/mL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 184,
+  "department": "General Medicine",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-16T00:00:00Z"
+  },
+  "result": "121.6",
+  "numeric_result": 121.6,
+  "unit": "mmHg",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 250,
+  "department": "Neurology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-07-08T00:00:00Z"
+  },
+  "result": "230.5",
+  "numeric_result": 230.5,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "routine",
+   "urgent"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 112,
+  "department": "Orthopedics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-16T00:00:00Z"
+  },
+  "result": "119.1",
+  "numeric_result": 119.1,
+  "unit": "mmHg",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 243,
+  "department": "General Medicine",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-07-30T00:00:00Z"
+  },
+  "result": "216.3",
+  "numeric_result": 216.3,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 58,
+  "department": "Dermatology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "result": "106.0",
+  "numeric_result": 106.0,
+  "unit": "mmHg",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "urgent",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 73,
+  "department": "Cardiology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-05T00:00:00Z"
+  },
+  "result": "42.0",
+  "numeric_result": 42.0,
+  "unit": "ng/mL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "follow-up",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 263,
+  "department": "Orthopedics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-25T00:00:00Z"
+  },
+  "result": "13.4",
+  "numeric_result": 13.4,
+  "unit": "g/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "repeat",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 259,
+  "department": "General Medicine",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-05T00:00:00Z"
+  },
+  "result": "8.8",
+  "numeric_result": 8.8,
+  "unit": "g/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "repeat",
+   "routine"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 5,
+  "department": "Pediatrics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-29T00:00:00Z"
+  },
+  "result": "160.6",
+  "numeric_result": 160.6,
+  "unit": "mmHg",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 1,
+  "department": "Neurology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-11T00:00:00Z"
+  },
+  "result": "0.7",
+  "numeric_result": 0.7,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 32,
+  "department": "Dermatology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-07T00:00:00Z"
+  },
+  "result": "152.8",
+  "numeric_result": 152.8,
+  "unit": "mmHg",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 2,
+  "department": "Pediatrics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-08-06T00:00:00Z"
+  },
+  "result": "242.7",
+  "numeric_result": 242.7,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 100,
+  "department": "Pediatrics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-19T00:00:00Z"
+  },
+  "result": "14.0",
+  "numeric_result": 14.0,
+  "unit": "g/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 116,
+  "department": "Cardiology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-17T00:00:00Z"
+  },
+  "result": "26.1",
+  "numeric_result": 26.1,
+  "unit": "ng/mL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 186,
+  "department": "Pediatrics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-09-25T00:00:00Z"
+  },
+  "result": "153.0",
+  "numeric_result": 153.0,
+  "unit": "mmHg",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "follow-up",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 14,
+  "department": "Dermatology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-09-09T00:00:00Z"
+  },
+  "result": "36.4",
+  "numeric_result": 36.4,
+  "unit": "ng/mL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 34,
+  "department": "Dermatology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-30T00:00:00Z"
+  },
+  "result": "1.1",
+  "numeric_result": 1.1,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "repeat"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 79,
+  "department": "Dermatology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-09-29T00:00:00Z"
+  },
+  "result": "51.4",
+  "numeric_result": 51.4,
+  "unit": "ng/mL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "routine"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 116,
+  "department": "Pediatrics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-10T00:00:00Z"
+  },
+  "result": "52.1",
+  "numeric_result": 52.1,
+  "unit": "ng/mL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "repeat",
+   "urgent"
+  ],
+  "reviewed_by": "Suresh Babu"
+ },
+ {
+  "patient_id": 8,
+  "department": "General Medicine",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-08-20T00:00:00Z"
+  },
+  "result": "8.8",
+  "numeric_result": 8.8,
+  "unit": "g/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "urgent",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 234,
+  "department": "General Medicine",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-29T00:00:00Z"
+  },
+  "result": "139.9",
+  "numeric_result": 139.9,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 232,
+  "department": "Orthopedics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-09-14T00:00:00Z"
+  },
+  "result": "126.7",
+  "numeric_result": 126.7,
+  "unit": "mmHg",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "fasting",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 233,
+  "department": "Cardiology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-09T00:00:00Z"
+  },
+  "result": "155.7",
+  "numeric_result": 155.7,
+  "unit": "mmHg",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 113,
+  "department": "Neurology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-30T00:00:00Z"
+  },
+  "result": "15.1",
+  "numeric_result": 15.1,
+  "unit": "g/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 40,
+  "department": "Neurology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-04T00:00:00Z"
+  },
+  "result": "72.8",
+  "numeric_result": 72.8,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "urgent"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 86,
+  "department": "General Medicine",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-02T00:00:00Z"
+  },
+  "result": "226.1",
+  "numeric_result": 226.1,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "follow-up",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 159,
+  "department": "Dermatology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-08-21T00:00:00Z"
+  },
+  "result": "174.3",
+  "numeric_result": 174.3,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 38,
+  "department": "Pediatrics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-16T00:00:00Z"
+  },
+  "result": "158.3",
+  "numeric_result": 158.3,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "repeat"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 29,
+  "department": "Orthopedics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-06T00:00:00Z"
+  },
+  "result": "9.7",
+  "numeric_result": 9.7,
+  "unit": "g/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "routine"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 20,
+  "department": "General Medicine",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-06T00:00:00Z"
+  },
+  "result": "0.5",
+  "numeric_result": 0.5,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 173,
+  "department": "Orthopedics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-21T00:00:00Z"
+  },
+  "result": "53.9",
+  "numeric_result": 53.9,
+  "unit": "ng/mL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "repeat",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 250,
+  "department": "Dermatology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-10-18T00:00:00Z"
+  },
+  "result": "0.9",
+  "numeric_result": 0.9,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 277,
+  "department": "Pediatrics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-06T00:00:00Z"
+  },
+  "result": "182.3",
+  "numeric_result": 182.3,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting",
+   "routine"
+  ],
+  "fasting": true,
+  "reviewed_by": "Kavitha Rao"
+ },
+ {
+  "patient_id": 143,
+  "department": "Cardiology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-09T00:00:00Z"
+  },
+  "result": "42.3",
+  "numeric_result": 42.3,
+  "unit": "ng/mL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 151,
+  "department": "Neurology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-18T00:00:00Z"
+  },
+  "result": "129.1",
+  "numeric_result": 129.1,
+  "unit": "mmHg",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "repeat",
+   "urgent"
+  ],
+  "reviewed_by": "Karthik Subramanian"
+ },
+ {
+  "patient_id": 172,
+  "department": "Dermatology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-09-29T00:00:00Z"
+  },
+  "result": "12.8",
+  "numeric_result": 12.8,
+  "unit": "g/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 53,
+  "department": "Orthopedics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-14T00:00:00Z"
+  },
+  "result": "1.4",
+  "numeric_result": 1.4,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting",
+   "repeat"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 121,
+  "department": "Neurology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-30T00:00:00Z"
+  },
+  "result": "90.0",
+  "numeric_result": 90.0,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "routine",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 263,
+  "department": "Dermatology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-09-13T00:00:00Z"
+  },
+  "result": "106.4",
+  "numeric_result": 106.4,
+  "unit": "mmHg",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "urgent",
+   "follow-up"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 10,
+  "department": "Pediatrics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-04T00:00:00Z"
+  },
+  "result": "1.6",
+  "numeric_result": 1.6,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "reviewed_by": "Shalini Verma"
+ },
+ {
+  "patient_id": 279,
+  "department": "Cardiology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-09-29T00:00:00Z"
+  },
+  "result": "56.9",
+  "numeric_result": 56.9,
+  "unit": "ng/mL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "repeat",
+   "follow-up"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 181,
+  "department": "Dermatology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-13T00:00:00Z"
+  },
+  "result": "250.3",
+  "numeric_result": 250.3,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "routine",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 236,
+  "department": "Orthopedics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-05T00:00:00Z"
+  },
+  "result": "15.4",
+  "numeric_result": 15.4,
+  "unit": "g/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "routine",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 10,
+  "department": "Pediatrics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-01T00:00:00Z"
+  },
+  "result": "1.2",
+  "numeric_result": 1.2,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "fasting",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 144,
+  "department": "Cardiology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-10T00:00:00Z"
+  },
+  "result": "0.6",
+  "numeric_result": 0.6,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 5,
+  "department": "General Medicine",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-13T00:00:00Z"
+  },
+  "result": "158.6",
+  "numeric_result": 158.6,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "routine",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 283,
+  "department": "Orthopedics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-25T00:00:00Z"
+  },
+  "result": "12.9",
+  "numeric_result": 12.9,
+  "unit": "g/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting",
+   "follow-up"
+  ],
+  "reviewed_by": "Priya Menon"
+ },
+ {
+  "patient_id": 58,
+  "department": "Neurology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-10T00:00:00Z"
+  },
+  "result": "94.6",
+  "numeric_result": 94.6,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "urgent",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 126,
+  "department": "Dermatology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-26T00:00:00Z"
+  },
+  "result": "2.0",
+  "numeric_result": 2.0,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 16,
+  "department": "Pediatrics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-02T00:00:00Z"
+  },
+  "result": "70.3",
+  "numeric_result": 70.3,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 122,
+  "department": "Dermatology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-02T00:00:00Z"
+  },
+  "result": "1.6",
+  "numeric_result": 1.6,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "repeat",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 60,
+  "department": "General Medicine",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-29T00:00:00Z"
+  },
+  "result": "146.3",
+  "numeric_result": 146.3,
+  "unit": "mmHg",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 57,
+  "department": "General Medicine",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-08-27T00:00:00Z"
+  },
+  "result": "15.8",
+  "numeric_result": 15.8,
+  "unit": "g/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 8,
+  "department": "Cardiology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-08-28T00:00:00Z"
+  },
+  "result": "11.5",
+  "numeric_result": 11.5,
+  "unit": "g/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 202,
+  "department": "General Medicine",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-09-11T00:00:00Z"
+  },
+  "result": "130.7",
+  "numeric_result": 130.7,
+  "unit": "mmHg",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "urgent",
+   "fasting"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 187,
+  "department": "General Medicine",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-26T00:00:00Z"
+  },
+  "result": "1.4",
+  "numeric_result": 1.4,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "fasting",
+   "follow-up"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 197,
+  "department": "Pediatrics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-18T00:00:00Z"
+  },
+  "result": "161.7",
+  "numeric_result": 161.7,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "routine",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 171,
+  "department": "Neurology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "result": "129.7",
+  "numeric_result": 129.7,
+  "unit": "mmHg",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "repeat",
+   "fasting"
+  ],
+  "reviewed_by": "Mohan Das"
+ },
+ {
+  "patient_id": 165,
+  "department": "Pediatrics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-13T00:00:00Z"
+  },
+  "result": "40.2",
+  "numeric_result": 40.2,
+  "unit": "ng/mL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "repeat",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 214,
+  "department": "Pediatrics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-15T00:00:00Z"
+  },
+  "result": "120.5",
+  "numeric_result": 120.5,
+  "unit": "mmHg",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 191,
+  "department": "Orthopedics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-07T00:00:00Z"
+  },
+  "result": "11.1",
+  "numeric_result": 11.1,
+  "unit": "g/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "fasting",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 32,
+  "department": "Cardiology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-06T00:00:00Z"
+  },
+  "result": "207.3",
+  "numeric_result": 207.3,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "repeat",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 179,
+  "department": "Neurology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-18T00:00:00Z"
+  },
+  "result": "236.5",
+  "numeric_result": 236.5,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "follow-up",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 176,
+  "department": "Dermatology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-03T00:00:00Z"
+  },
+  "result": "10.2",
+  "numeric_result": 10.2,
+  "unit": "g/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "urgent",
+   "follow-up"
+  ],
+  "reviewed_by": "Arun Kumar"
+ },
+ {
+  "patient_id": 12,
+  "department": "Pediatrics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-08T00:00:00Z"
+  },
+  "result": "161.4",
+  "numeric_result": 161.4,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 79,
+  "department": "Pediatrics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-04T00:00:00Z"
+  },
+  "result": "51.6",
+  "numeric_result": 51.6,
+  "unit": "ng/mL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "routine",
+   "urgent"
+  ],
+  "reviewed_by": "Sanjay Gupta"
+ },
+ {
+  "patient_id": 21,
+  "department": "Orthopedics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-12T00:00:00Z"
+  },
+  "result": "166.4",
+  "numeric_result": 166.4,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "repeat",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 100,
+  "department": "Cardiology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-26T00:00:00Z"
+  },
+  "result": "36.7",
+  "numeric_result": 36.7,
+  "unit": "ng/mL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "routine"
+  ],
+  "reviewed_by": "Revathi Pillai"
+ },
+ {
+  "patient_id": 191,
+  "department": "Pediatrics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-15T00:00:00Z"
+  },
+  "result": "1.0",
+  "numeric_result": 1.0,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "follow-up",
+   "fasting"
+  ],
+  "fasting": true,
+  "reviewed_by": "Karthik Subramanian"
+ },
+ {
+  "patient_id": 190,
+  "department": "Dermatology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-07-12T00:00:00Z"
+  },
+  "result": "130.2",
+  "numeric_result": 130.2,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 111,
+  "department": "Dermatology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-10-16T00:00:00Z"
+  },
+  "result": "104.6",
+  "numeric_result": 104.6,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 163,
+  "department": "Cardiology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-07T00:00:00Z"
+  },
+  "result": "1.4",
+  "numeric_result": 1.4,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 63,
+  "department": "Orthopedics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-08-29T00:00:00Z"
+  },
+  "result": "214.2",
+  "numeric_result": 214.2,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "fasting",
+   "follow-up"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 233,
+  "department": "Cardiology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-26T00:00:00Z"
+  },
+  "result": "143.4",
+  "numeric_result": 143.4,
+  "unit": "mmHg",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 46,
+  "department": "Orthopedics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-09-29T00:00:00Z"
+  },
+  "result": "119.9",
+  "numeric_result": 119.9,
+  "unit": "mmHg",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "follow-up"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 125,
+  "department": "General Medicine",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-31T00:00:00Z"
+  },
+  "result": "107.7",
+  "numeric_result": 107.7,
+  "unit": "mmHg",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 38,
+  "department": "Cardiology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-14T00:00:00Z"
+  },
+  "result": "1.2",
+  "numeric_result": 1.2,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "repeat"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 204,
+  "department": "Neurology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-03T00:00:00Z"
+  },
+  "result": "0.6",
+  "numeric_result": 0.6,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 68,
+  "department": "Orthopedics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-04T00:00:00Z"
+  },
+  "result": "57.3",
+  "numeric_result": 57.3,
+  "unit": "ng/mL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "follow-up",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 28,
+  "department": "Cardiology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-09-26T00:00:00Z"
+  },
+  "result": "11.3",
+  "numeric_result": 11.3,
+  "unit": "g/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "follow-up",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 292,
+  "department": "General Medicine",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-25T00:00:00Z"
+  },
+  "result": "0.6",
+  "numeric_result": 0.6,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 102,
+  "department": "Pediatrics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-10-01T00:00:00Z"
+  },
+  "result": "1.9",
+  "numeric_result": 1.9,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "routine"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 20,
+  "department": "Dermatology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-09-15T00:00:00Z"
+  },
+  "result": "39.4",
+  "numeric_result": 39.4,
+  "unit": "ng/mL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 54,
+  "department": "Neurology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-22T00:00:00Z"
+  },
+  "result": "131.2",
+  "numeric_result": 131.2,
+  "unit": "mmHg",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 138,
+  "department": "Dermatology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-19T00:00:00Z"
+  },
+  "result": "1.8",
+  "numeric_result": 1.8,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 287,
+  "department": "Pediatrics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-02T00:00:00Z"
+  },
+  "result": "176.2",
+  "numeric_result": 176.2,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "fasting",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 6,
+  "department": "Orthopedics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-02T00:00:00Z"
+  },
+  "result": "10.0",
+  "numeric_result": 10.0,
+  "unit": "g/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "routine",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 73,
+  "department": "Orthopedics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-06T00:00:00Z"
+  },
+  "result": "43.9",
+  "numeric_result": 43.9,
+  "unit": "ng/mL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "repeat",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 260,
+  "department": "Pediatrics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-17T00:00:00Z"
+  },
+  "result": "90.8",
+  "numeric_result": 90.8,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 154,
+  "department": "Cardiology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-10-03T00:00:00Z"
+  },
+  "result": "117.1",
+  "numeric_result": 117.1,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "urgent",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 93,
+  "department": "Cardiology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-09-23T00:00:00Z"
+  },
+  "result": "163.1",
+  "numeric_result": 163.1,
+  "unit": "mmHg",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 84,
+  "department": "Cardiology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-05T00:00:00Z"
+  },
+  "result": "1.4",
+  "numeric_result": 1.4,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "follow-up",
+   "urgent"
+  ],
+  "fasting": true,
+  "reviewed_by": "Deepa Joseph"
+ },
+ {
+  "patient_id": 39,
+  "department": "Neurology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-21T00:00:00Z"
+  },
+  "result": "14.7",
+  "numeric_result": 14.7,
+  "unit": "g/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 260,
+  "department": "Orthopedics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-21T00:00:00Z"
+  },
+  "result": "0.8",
+  "numeric_result": 0.8,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 192,
+  "department": "Orthopedics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-08-15T00:00:00Z"
+  },
+  "result": "256.0",
+  "numeric_result": 256.0,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 253,
+  "department": "Neurology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-11T00:00:00Z"
+  },
+  "result": "165.8",
+  "numeric_result": 165.8,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "fasting": true,
+  "reviewed_by": "Suresh Babu"
+ },
+ {
+  "patient_id": 212,
+  "department": "Orthopedics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-19T00:00:00Z"
+  },
+  "result": "40.5",
+  "numeric_result": 40.5,
+  "unit": "ng/mL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 104,
+  "department": "Pediatrics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-07-03T00:00:00Z"
+  },
+  "result": "146.6",
+  "numeric_result": 146.6,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 169,
+  "department": "General Medicine",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-19T00:00:00Z"
+  },
+  "result": "108.8",
+  "numeric_result": 108.8,
+  "unit": "mmHg",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "repeat",
+   "follow-up"
+  ],
+  "reviewed_by": "Anitha Reddy"
+ },
+ {
+  "patient_id": 273,
+  "department": "Orthopedics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-10-25T00:00:00Z"
+  },
+  "result": "170.0",
+  "numeric_result": 170.0,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "repeat",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 27,
+  "department": "Dermatology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-05T00:00:00Z"
+  },
+  "result": "187.7",
+  "numeric_result": 187.7,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "routine",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 241,
+  "department": "General Medicine",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-09-20T00:00:00Z"
+  },
+  "result": "26.4",
+  "numeric_result": 26.4,
+  "unit": "ng/mL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "follow-up",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 55,
+  "department": "Cardiology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-25T00:00:00Z"
+  },
+  "result": "160.9",
+  "numeric_result": 160.9,
+  "unit": "mmHg",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "routine",
+   "urgent"
+  ],
+  "reviewed_by": "Farhan Sheikh"
+ },
+ {
+  "patient_id": 139,
+  "department": "Cardiology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-07-24T00:00:00Z"
+  },
+  "result": "177.5",
+  "numeric_result": 177.5,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "repeat",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 92,
+  "department": "Pediatrics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-06T00:00:00Z"
+  },
+  "result": "8.4",
+  "numeric_result": 8.4,
+  "unit": "g/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "repeat",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 300,
+  "department": "Neurology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-03T00:00:00Z"
+  },
+  "result": "1.1",
+  "numeric_result": 1.1,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 291,
+  "department": "Pediatrics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-10-03T00:00:00Z"
+  },
+  "result": "167.3",
+  "numeric_result": 167.3,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 162,
+  "department": "Pediatrics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-06T00:00:00Z"
+  },
+  "result": "1.6",
+  "numeric_result": 1.6,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "urgent"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 232,
+  "department": "Dermatology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-08-16T00:00:00Z"
+  },
+  "result": "231.9",
+  "numeric_result": 231.9,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "urgent",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 191,
+  "department": "Dermatology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-09-30T00:00:00Z"
+  },
+  "result": "13.3",
+  "numeric_result": 13.3,
+  "unit": "g/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "urgent",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 209,
+  "department": "Pediatrics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-19T00:00:00Z"
+  },
+  "result": "1.9",
+  "numeric_result": 1.9,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "repeat",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 281,
+  "department": "Cardiology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-16T00:00:00Z"
+  },
+  "result": "9.7",
+  "numeric_result": 9.7,
+  "unit": "g/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 261,
+  "department": "Dermatology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-01T00:00:00Z"
+  },
+  "result": "1.4",
+  "numeric_result": 1.4,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 63,
+  "department": "Neurology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-23T00:00:00Z"
+  },
+  "result": "208.0",
+  "numeric_result": 208.0,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "repeat",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 215,
+  "department": "General Medicine",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-10-01T00:00:00Z"
+  },
+  "result": "118.0",
+  "numeric_result": 118.0,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 16,
+  "department": "Dermatology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-10-17T00:00:00Z"
+  },
+  "result": "0.7",
+  "numeric_result": 0.7,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "repeat",
+   "routine"
+  ],
+  "reviewed_by": "Kavitha Rao"
+ },
+ {
+  "patient_id": 117,
+  "department": "Orthopedics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-10-08T00:00:00Z"
+  },
+  "result": "1.1",
+  "numeric_result": 1.1,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 75,
+  "department": "General Medicine",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-25T00:00:00Z"
+  },
+  "result": "11.9",
+  "numeric_result": 11.9,
+  "unit": "g/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "urgent",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 44,
+  "department": "Dermatology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-13T00:00:00Z"
+  },
+  "result": "253.3",
+  "numeric_result": 253.3,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "follow-up",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 208,
+  "department": "Orthopedics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-07T00:00:00Z"
+  },
+  "result": "107.3",
+  "numeric_result": 107.3,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "repeat",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 20,
+  "department": "Orthopedics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-18T00:00:00Z"
+  },
+  "result": "245.4",
+  "numeric_result": 245.4,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "routine",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 262,
+  "department": "Pediatrics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-09-23T00:00:00Z"
+  },
+  "result": "9.6",
+  "numeric_result": 9.6,
+  "unit": "g/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "fasting",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 239,
+  "department": "Cardiology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-08-15T00:00:00Z"
+  },
+  "result": "103.2",
+  "numeric_result": 103.2,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 155,
+  "department": "Neurology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-08-07T00:00:00Z"
+  },
+  "result": "8.6",
+  "numeric_result": 8.6,
+  "unit": "g/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "urgent",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 162,
+  "department": "General Medicine",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-12T00:00:00Z"
+  },
+  "result": "45.9",
+  "numeric_result": 45.9,
+  "unit": "ng/mL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 138,
+  "department": "Pediatrics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-06T00:00:00Z"
+  },
+  "result": "147.7",
+  "numeric_result": 147.7,
+  "unit": "mmHg",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 187,
+  "department": "Orthopedics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-04T00:00:00Z"
+  },
+  "result": "73.7",
+  "numeric_result": 73.7,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "repeat"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 122,
+  "department": "Dermatology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-27T00:00:00Z"
+  },
+  "result": "8.3",
+  "numeric_result": 8.3,
+  "unit": "g/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "follow-up",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 4,
+  "department": "Neurology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-09-25T00:00:00Z"
+  },
+  "result": "21.9",
+  "numeric_result": 21.9,
+  "unit": "ng/mL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "routine",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 133,
+  "department": "Pediatrics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-01T00:00:00Z"
+  },
+  "result": "43.5",
+  "numeric_result": 43.5,
+  "unit": "ng/mL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "repeat",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 159,
+  "department": "Neurology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-09T00:00:00Z"
+  },
+  "result": "137.3",
+  "numeric_result": 137.3,
+  "unit": "mmHg",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "urgent",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 142,
+  "department": "Orthopedics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-22T00:00:00Z"
+  },
+  "result": "1.1",
+  "numeric_result": 1.1,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "routine",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 143,
+  "department": "Pediatrics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-28T00:00:00Z"
+  },
+  "result": "90.4",
+  "numeric_result": 90.4,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "fasting",
+   "urgent"
+  ],
+  "reviewed_by": "Revathi Pillai"
+ },
+ {
+  "patient_id": 117,
+  "department": "Pediatrics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-08-09T00:00:00Z"
+  },
+  "result": "240.3",
+  "numeric_result": 240.3,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "repeat",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 28,
+  "department": "Pediatrics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-10-06T00:00:00Z"
+  },
+  "result": "1.4",
+  "numeric_result": 1.4,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "routine",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 237,
+  "department": "Orthopedics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-05T00:00:00Z"
+  },
+  "result": "145.1",
+  "numeric_result": 145.1,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "urgent",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 217,
+  "department": "Cardiology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-19T00:00:00Z"
+  },
+  "result": "131.2",
+  "numeric_result": 131.2,
+  "unit": "mmHg",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "urgent",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 79,
+  "department": "Pediatrics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-10T00:00:00Z"
+  },
+  "result": "143.2",
+  "numeric_result": 143.2,
+  "unit": "mmHg",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 154,
+  "department": "Dermatology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-25T00:00:00Z"
+  },
+  "result": "1.0",
+  "numeric_result": 1.0,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 284,
+  "department": "Dermatology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-19T00:00:00Z"
+  },
+  "result": "1.7",
+  "numeric_result": 1.7,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "urgent",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 20,
+  "department": "Orthopedics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-12T00:00:00Z"
+  },
+  "result": "104.5",
+  "numeric_result": 104.5,
+  "unit": "mmHg",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 223,
+  "department": "Dermatology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-01T00:00:00Z"
+  },
+  "result": "48.6",
+  "numeric_result": 48.6,
+  "unit": "ng/mL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "fasting",
+   "repeat"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 133,
+  "department": "Pediatrics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-27T00:00:00Z"
+  },
+  "result": "11.9",
+  "numeric_result": 11.9,
+  "unit": "g/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "reviewed_by": "Mohan Das"
+ },
+ {
+  "patient_id": 252,
+  "department": "Orthopedics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-22T00:00:00Z"
+  },
+  "result": "1.9",
+  "numeric_result": 1.9,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "repeat",
+   "routine"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 289,
+  "department": "General Medicine",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-11T00:00:00Z"
+  },
+  "result": "127.0",
+  "numeric_result": 127.0,
+  "unit": "mmHg",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "fasting",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 33,
+  "department": "Pediatrics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-19T00:00:00Z"
+  },
+  "result": "147.4",
+  "numeric_result": 147.4,
+  "unit": "mmHg",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "urgent",
+   "follow-up"
+  ],
+  "reviewed_by": "Naveen Chandran"
+ },
+ {
+  "patient_id": 212,
+  "department": "General Medicine",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-09-20T00:00:00Z"
+  },
+  "result": "33.9",
+  "numeric_result": 33.9,
+  "unit": "ng/mL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "urgent",
+   "repeat"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 87,
+  "department": "Cardiology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-22T00:00:00Z"
+  },
+  "result": "0.6",
+  "numeric_result": 0.6,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 64,
+  "department": "Cardiology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-21T00:00:00Z"
+  },
+  "result": "234.0",
+  "numeric_result": 234.0,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "follow-up"
+  ],
+  "reviewed_by": "Mohan Das"
+ },
+ {
+  "patient_id": 116,
+  "department": "General Medicine",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-25T00:00:00Z"
+  },
+  "result": "0.9",
+  "numeric_result": 0.9,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "routine",
+   "follow-up"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 67,
+  "department": "Cardiology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-12T00:00:00Z"
+  },
+  "result": "168.0",
+  "numeric_result": 168.0,
+  "unit": "mmHg",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 12,
+  "department": "Pediatrics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-31T00:00:00Z"
+  },
+  "result": "10.5",
+  "numeric_result": 10.5,
+  "unit": "g/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "repeat"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 294,
+  "department": "Neurology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-25T00:00:00Z"
+  },
+  "result": "14.7",
+  "numeric_result": 14.7,
+  "unit": "g/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "fasting",
+   "routine"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 114,
+  "department": "General Medicine",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-09-27T00:00:00Z"
+  },
+  "result": "12.4",
+  "numeric_result": 12.4,
+  "unit": "ng/mL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "routine"
+  ],
+  "fasting": true,
+  "reviewed_by": "Meena Iyer"
+ },
+ {
+  "patient_id": 116,
+  "department": "Pediatrics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-26T00:00:00Z"
+  },
+  "result": "50.0",
+  "numeric_result": 50.0,
+  "unit": "ng/mL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "follow-up",
+   "repeat"
+  ],
+  "reviewed_by": "Rajesh Nair"
+ },
+ {
+  "patient_id": 193,
+  "department": "Cardiology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-06T00:00:00Z"
+  },
+  "result": "175.4",
+  "numeric_result": 175.4,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "urgent",
+   "follow-up"
+  ],
+  "reviewed_by": "Arun Kumar"
+ },
+ {
+  "patient_id": 138,
+  "department": "Cardiology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-09-29T00:00:00Z"
+  },
+  "result": "10.8",
+  "numeric_result": 10.8,
+  "unit": "g/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 40,
+  "department": "Dermatology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-24T00:00:00Z"
+  },
+  "result": "157.5",
+  "numeric_result": 157.5,
+  "unit": "mmHg",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "follow-up",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 106,
+  "department": "Orthopedics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-01T00:00:00Z"
+  },
+  "result": "146.1",
+  "numeric_result": 146.1,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "follow-up",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 216,
+  "department": "Neurology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-22T00:00:00Z"
+  },
+  "result": "8.9",
+  "numeric_result": 8.9,
+  "unit": "g/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "urgent",
+   "routine"
+  ],
+  "reviewed_by": "Sanjay Gupta"
+ },
+ {
+  "patient_id": 269,
+  "department": "Orthopedics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-31T00:00:00Z"
+  },
+  "result": "8.3",
+  "numeric_result": 8.3,
+  "unit": "g/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "repeat"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 86,
+  "department": "Cardiology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-12T00:00:00Z"
+  },
+  "result": "11.3",
+  "numeric_result": 11.3,
+  "unit": "g/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "fasting",
+   "follow-up"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 121,
+  "department": "Neurology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-10-24T00:00:00Z"
+  },
+  "result": "2.0",
+  "numeric_result": 2.0,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 261,
+  "department": "Pediatrics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-08-11T00:00:00Z"
+  },
+  "result": "174.0",
+  "numeric_result": 174.0,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "routine",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 278,
+  "department": "Dermatology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-10-23T00:00:00Z"
+  },
+  "result": "1.6",
+  "numeric_result": 1.6,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "urgent",
+   "follow-up"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 224,
+  "department": "General Medicine",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-17T00:00:00Z"
+  },
+  "result": "56.2",
+  "numeric_result": 56.2,
+  "unit": "ng/mL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 265,
+  "department": "Cardiology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-10T00:00:00Z"
+  },
+  "result": "176.9",
+  "numeric_result": 176.9,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 39,
+  "department": "Cardiology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-26T00:00:00Z"
+  },
+  "result": "15.8",
+  "numeric_result": 15.8,
+  "unit": "g/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 210,
+  "department": "Cardiology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-26T00:00:00Z"
+  },
+  "result": "8.1",
+  "numeric_result": 8.1,
+  "unit": "g/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "repeat",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 73,
+  "department": "General Medicine",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-11T00:00:00Z"
+  },
+  "result": "1.0",
+  "numeric_result": 1.0,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "repeat",
+   "urgent"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 206,
+  "department": "Dermatology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-30T00:00:00Z"
+  },
+  "result": "86.3",
+  "numeric_result": 86.3,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "urgent",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 161,
+  "department": "Orthopedics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-09-19T00:00:00Z"
+  },
+  "result": "26.5",
+  "numeric_result": 26.5,
+  "unit": "ng/mL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 24,
+  "department": "General Medicine",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-18T00:00:00Z"
+  },
+  "result": "55.3",
+  "numeric_result": 55.3,
+  "unit": "ng/mL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "repeat",
+   "follow-up"
+  ],
+  "reviewed_by": "Anitha Reddy"
+ },
+ {
+  "patient_id": 136,
+  "department": "General Medicine",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-07-25T00:00:00Z"
+  },
+  "result": "180.9",
+  "numeric_result": 180.9,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 49,
+  "department": "Neurology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-31T00:00:00Z"
+  },
+  "result": "104.7",
+  "numeric_result": 104.7,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "routine",
+   "fasting"
+  ],
+  "reviewed_by": "Shalini Verma"
+ },
+ {
+  "patient_id": 259,
+  "department": "Cardiology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-24T00:00:00Z"
+  },
+  "result": "145.5",
+  "numeric_result": 145.5,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "reviewed_by": "Suresh Babu"
+ },
+ {
+  "patient_id": 162,
+  "department": "Cardiology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-13T00:00:00Z"
+  },
+  "result": "0.5",
+  "numeric_result": 0.5,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "follow-up",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 1,
+  "department": "Dermatology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-09-28T00:00:00Z"
+  },
+  "result": "111.9",
+  "numeric_result": 111.9,
+  "unit": "mmHg",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "repeat"
+  ],
+  "reviewed_by": "Shalini Verma"
+ },
+ {
+  "patient_id": 96,
+  "department": "Neurology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-17T00:00:00Z"
+  },
+  "result": "1.3",
+  "numeric_result": 1.3,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "repeat",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 112,
+  "department": "Dermatology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-13T00:00:00Z"
+  },
+  "result": "1.9",
+  "numeric_result": 1.9,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "follow-up"
+  ],
+  "reviewed_by": "Meena Iyer"
+ },
+ {
+  "patient_id": 80,
+  "department": "Orthopedics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-26T00:00:00Z"
+  },
+  "result": "223.7",
+  "numeric_result": 223.7,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "repeat",
+   "routine"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 262,
+  "department": "Orthopedics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-28T00:00:00Z"
+  },
+  "result": "0.9",
+  "numeric_result": 0.9,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 136,
+  "department": "Cardiology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-01T00:00:00Z"
+  },
+  "result": "135.6",
+  "numeric_result": 135.6,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "urgent",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 253,
+  "department": "Cardiology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-07-26T00:00:00Z"
+  },
+  "result": "190.7",
+  "numeric_result": 190.7,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "urgent",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 112,
+  "department": "Neurology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-10-20T00:00:00Z"
+  },
+  "result": "121.6",
+  "numeric_result": 121.6,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "routine",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 141,
+  "department": "Orthopedics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-13T00:00:00Z"
+  },
+  "result": "11.3",
+  "numeric_result": 11.3,
+  "unit": "g/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "follow-up",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 242,
+  "department": "Pediatrics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-10-19T00:00:00Z"
+  },
+  "result": "151.3",
+  "numeric_result": 151.3,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 246,
+  "department": "Pediatrics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-09T00:00:00Z"
+  },
+  "result": "119.5",
+  "numeric_result": 119.5,
+  "unit": "mmHg",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 266,
+  "department": "General Medicine",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-09-02T00:00:00Z"
+  },
+  "result": "30.3",
+  "numeric_result": 30.3,
+  "unit": "ng/mL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 11,
+  "department": "Dermatology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-09-24T00:00:00Z"
+  },
+  "result": "36.2",
+  "numeric_result": 36.2,
+  "unit": "ng/mL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "fasting",
+   "follow-up"
+  ],
+  "fasting": false,
+  "reviewed_by": "Naveen Chandran"
+ },
+ {
+  "patient_id": 105,
+  "department": "Dermatology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-09-03T00:00:00Z"
+  },
+  "result": "15.0",
+  "numeric_result": 15.0,
+  "unit": "g/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 253,
+  "department": "Cardiology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-07T00:00:00Z"
+  },
+  "result": "40.0",
+  "numeric_result": 40.0,
+  "unit": "ng/mL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "fasting",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 142,
+  "department": "Orthopedics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-20T00:00:00Z"
+  },
+  "result": "255.0",
+  "numeric_result": 255.0,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "repeat",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 121,
+  "department": "Pediatrics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-20T00:00:00Z"
+  },
+  "result": "109.0",
+  "numeric_result": 109.0,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 236,
+  "department": "Dermatology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-02T00:00:00Z"
+  },
+  "result": "165.4",
+  "numeric_result": 165.4,
+  "unit": "mmHg",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "repeat",
+   "routine"
+  ],
+  "reviewed_by": "Deepa Joseph"
+ },
+ {
+  "patient_id": 113,
+  "department": "Neurology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-14T00:00:00Z"
+  },
+  "result": "1.2",
+  "numeric_result": 1.2,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "fasting",
+   "routine"
+  ],
+  "reviewed_by": "Suresh Babu"
+ },
+ {
+  "patient_id": 87,
+  "department": "Dermatology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-10-02T00:00:00Z"
+  },
+  "result": "123.9",
+  "numeric_result": 123.9,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "repeat",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 82,
+  "department": "Orthopedics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-27T00:00:00Z"
+  },
+  "result": "116.7",
+  "numeric_result": 116.7,
+  "unit": "mmHg",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "routine",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 193,
+  "department": "Orthopedics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-14T00:00:00Z"
+  },
+  "result": "1.6",
+  "numeric_result": 1.6,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "routine",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 196,
+  "department": "Orthopedics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-08T00:00:00Z"
+  },
+  "result": "29.0",
+  "numeric_result": 29.0,
+  "unit": "ng/mL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "repeat",
+   "follow-up"
+  ],
+  "fasting": false,
+  "reviewed_by": "Rajesh Nair"
+ },
+ {
+  "patient_id": 62,
+  "department": "Orthopedics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-11T00:00:00Z"
+  },
+  "result": "1.9",
+  "numeric_result": 1.9,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "urgent"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 14,
+  "department": "Pediatrics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-10T00:00:00Z"
+  },
+  "result": "14.1",
+  "numeric_result": 14.1,
+  "unit": "g/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 62,
+  "department": "Dermatology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-17T00:00:00Z"
+  },
+  "result": "155.8",
+  "numeric_result": 155.8,
+  "unit": "mmHg",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "routine",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 231,
+  "department": "Dermatology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-24T00:00:00Z"
+  },
+  "result": "18.6",
+  "numeric_result": 18.6,
+  "unit": "ng/mL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "repeat",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 151,
+  "department": "Orthopedics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-15T00:00:00Z"
+  },
+  "result": "12.5",
+  "numeric_result": 12.5,
+  "unit": "g/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "urgent"
+  ],
+  "reviewed_by": "Anitha Reddy"
+ },
+ {
+  "patient_id": 218,
+  "department": "Neurology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-09-12T00:00:00Z"
+  },
+  "result": "14.4",
+  "numeric_result": 14.4,
+  "unit": "g/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 35,
+  "department": "Cardiology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-08-25T00:00:00Z"
+  },
+  "result": "247.7",
+  "numeric_result": 247.7,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 218,
+  "department": "Dermatology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-10-12T00:00:00Z"
+  },
+  "result": "1.1",
+  "numeric_result": 1.1,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "urgent",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 126,
+  "department": "General Medicine",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-31T00:00:00Z"
+  },
+  "result": "105.5",
+  "numeric_result": 105.5,
+  "unit": "mmHg",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 247,
+  "department": "Orthopedics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-07-28T00:00:00Z"
+  },
+  "result": "213.3",
+  "numeric_result": 213.3,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "routine",
+   "follow-up"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 207,
+  "department": "General Medicine",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-05T00:00:00Z"
+  },
+  "result": "109.9",
+  "numeric_result": 109.9,
+  "unit": "mmHg",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 138,
+  "department": "Cardiology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-02T00:00:00Z"
+  },
+  "result": "11.0",
+  "numeric_result": 11.0,
+  "unit": "g/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "urgent",
+   "fasting"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 120,
+  "department": "General Medicine",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-12T00:00:00Z"
+  },
+  "result": "114.8",
+  "numeric_result": 114.8,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "follow-up",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 204,
+  "department": "Dermatology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-06T00:00:00Z"
+  },
+  "result": "159.6",
+  "numeric_result": 159.6,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "follow-up",
+   "repeat"
+  ],
+  "reviewed_by": "Lakshmi Narayan"
+ },
+ {
+  "patient_id": 65,
+  "department": "Neurology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-19T00:00:00Z"
+  },
+  "result": "1.7",
+  "numeric_result": 1.7,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "repeat",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 90,
+  "department": "Neurology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-20T00:00:00Z"
+  },
+  "result": "171.3",
+  "numeric_result": 171.3,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 209,
+  "department": "Pediatrics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-10-21T00:00:00Z"
+  },
+  "result": "40.7",
+  "numeric_result": 40.7,
+  "unit": "ng/mL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 18,
+  "department": "Neurology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-09-14T00:00:00Z"
+  },
+  "result": "11.0",
+  "numeric_result": 11.0,
+  "unit": "g/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 233,
+  "department": "Cardiology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-20T00:00:00Z"
+  },
+  "result": "81.1",
+  "numeric_result": 81.1,
+  "unit": "mg/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "follow-up",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 231,
+  "department": "Orthopedics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-07T00:00:00Z"
+  },
+  "result": "14.6",
+  "numeric_result": 14.6,
+  "unit": "ng/mL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "routine",
+   "fasting"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 219,
+  "department": "Orthopedics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-06T00:00:00Z"
+  },
+  "result": "2.0",
+  "numeric_result": 2.0,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 57,
+  "department": "Cardiology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-08-02T00:00:00Z"
+  },
+  "result": "1.4",
+  "numeric_result": 1.4,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "routine"
+  ],
+  "reviewed_by": "Rajesh Nair"
+ },
+ {
+  "patient_id": 216,
+  "department": "Cardiology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-10-05T00:00:00Z"
+  },
+  "result": "0.9",
+  "numeric_result": 0.9,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 172,
+  "department": "Orthopedics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-26T00:00:00Z"
+  },
+  "result": "164.8",
+  "numeric_result": 164.8,
+  "unit": "mmHg",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "follow-up",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 204,
+  "department": "Neurology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-01T00:00:00Z"
+  },
+  "result": "136.8",
+  "numeric_result": 136.8,
+  "unit": "mmHg",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 103,
+  "department": "Orthopedics",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-14T00:00:00Z"
+  },
+  "result": "0.8",
+  "numeric_result": 0.8,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 221,
+  "department": "General Medicine",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-03T00:00:00Z"
+  },
+  "result": "8.0",
+  "numeric_result": 8.0,
+  "unit": "g/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 89,
+  "department": "General Medicine",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-08-21T00:00:00Z"
+  },
+  "result": "112.1",
+  "numeric_result": 112.1,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "fasting",
+   "urgent"
+  ],
+  "reviewed_by": "Farhan Sheikh"
+ },
+ {
+  "patient_id": 194,
+  "department": "Pediatrics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-08-04T00:00:00Z"
+  },
+  "result": "91.1",
+  "numeric_result": 91.1,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "fasting",
+   "urgent"
+  ],
+  "reviewed_by": "Mohan Das"
+ },
+ {
+  "patient_id": 261,
+  "department": "Pediatrics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-13T00:00:00Z"
+  },
+  "result": "156.0",
+  "numeric_result": 156.0,
+  "unit": "mmHg",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "fasting",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 100,
+  "department": "Cardiology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-17T00:00:00Z"
+  },
+  "result": "143.4",
+  "numeric_result": 143.4,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "repeat"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 149,
+  "department": "Orthopedics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-11T00:00:00Z"
+  },
+  "result": "207.0",
+  "numeric_result": 207.0,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 1,
+  "department": "Pediatrics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-07-14T00:00:00Z"
+  },
+  "result": "24.2",
+  "numeric_result": 24.2,
+  "unit": "ng/mL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "urgent"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 82,
+  "department": "Dermatology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-28T00:00:00Z"
+  },
+  "result": "167.3",
+  "numeric_result": 167.3,
+  "unit": "mmHg",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "repeat"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 241,
+  "department": "General Medicine",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-20T00:00:00Z"
+  },
+  "result": "169.6",
+  "numeric_result": 169.6,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 257,
+  "department": "Dermatology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-20T00:00:00Z"
+  },
+  "result": "138.1",
+  "numeric_result": 138.1,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "fasting",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 84,
+  "department": "Neurology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-08T00:00:00Z"
+  },
+  "result": "146.0",
+  "numeric_result": 146.0,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "routine",
+   "follow-up"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 237,
+  "department": "Pediatrics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-24T00:00:00Z"
+  },
+  "result": "253.4",
+  "numeric_result": 253.4,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "urgent",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 80,
+  "department": "Neurology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-25T00:00:00Z"
+  },
+  "result": "154.9",
+  "numeric_result": 154.9,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 165,
+  "department": "General Medicine",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-13T00:00:00Z"
+  },
+  "result": "8.5",
+  "numeric_result": 8.5,
+  "unit": "g/dL",
+  "clinical_note": "Referred for review",
+  "tags": [
+   "lab",
+   "routine"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 160,
+  "department": "Orthopedics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-09-07T00:00:00Z"
+  },
+  "result": "15.1",
+  "numeric_result": 15.1,
+  "unit": "g/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "routine",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 279,
+  "department": "General Medicine",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-02T00:00:00Z"
+  },
+  "result": "9.2",
+  "numeric_result": 9.2,
+  "unit": "g/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "routine",
+   "fasting"
+  ],
+  "reviewed_by": "Anitha Reddy"
+ },
+ {
+  "patient_id": 295,
+  "department": "Dermatology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-10-08T00:00:00Z"
+  },
+  "result": "8.1",
+  "numeric_result": 8.1,
+  "unit": "g/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "routine",
+   "urgent"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 148,
+  "department": "General Medicine",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-06T00:00:00Z"
+  },
+  "result": "1.2",
+  "numeric_result": 1.2,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "routine",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 135,
+  "department": "Dermatology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-09-23T00:00:00Z"
+  },
+  "result": "39.5",
+  "numeric_result": 39.5,
+  "unit": "ng/mL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "fasting",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 199,
+  "department": "Dermatology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-28T00:00:00Z"
+  },
+  "result": "1.2",
+  "numeric_result": 1.2,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 193,
+  "department": "Orthopedics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-10T00:00:00Z"
+  },
+  "result": "239.6",
+  "numeric_result": 239.6,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 296,
+  "department": "General Medicine",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-10-21T00:00:00Z"
+  },
+  "result": "241.1",
+  "numeric_result": 241.1,
+  "unit": "mg/dL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "routine",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 141,
+  "department": "Neurology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-07-18T00:00:00Z"
+  },
+  "result": "165.9",
+  "numeric_result": 165.9,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "urgent",
+   "follow-up"
+  ]
+ },
+ {
+  "patient_id": 210,
+  "department": "Neurology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-09-07T00:00:00Z"
+  },
+  "result": "147.0",
+  "numeric_result": 147.0,
+  "unit": "mmHg",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "fasting",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 13,
+  "department": "Pediatrics",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-24T00:00:00Z"
+  },
+  "result": "12.4",
+  "numeric_result": 12.4,
+  "unit": "g/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 126,
+  "department": "Dermatology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-09-21T00:00:00Z"
+  },
+  "result": "15.8",
+  "numeric_result": 15.8,
+  "unit": "g/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "repeat",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 196,
+  "department": "Neurology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-10-03T00:00:00Z"
+  },
+  "result": "100.2",
+  "numeric_result": 100.2,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "fasting",
+   "routine"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 49,
+  "department": "Neurology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-10T00:00:00Z"
+  },
+  "result": "149.8",
+  "numeric_result": 149.8,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 274,
+  "department": "Pediatrics",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-29T00:00:00Z"
+  },
+  "result": "12.9",
+  "numeric_result": 12.9,
+  "unit": "ng/mL",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "follow-up",
+   "fasting"
+  ],
+  "reviewed_by": "Shalini Verma"
+ },
+ {
+  "patient_id": 122,
+  "department": "Pediatrics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-09T00:00:00Z"
+  },
+  "result": "203.6",
+  "numeric_result": 203.6,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 149,
+  "department": "Neurology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-29T00:00:00Z"
+  },
+  "result": "0.7",
+  "numeric_result": 0.7,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 226,
+  "department": "Neurology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-25T00:00:00Z"
+  },
+  "result": "125.1",
+  "numeric_result": 125.1,
+  "unit": "mmHg",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "urgent",
+   "repeat"
+  ]
+ },
+ {
+  "patient_id": 172,
+  "department": "General Medicine",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-17T00:00:00Z"
+  },
+  "result": "123.3",
+  "numeric_result": 123.3,
+  "unit": "mmHg",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 174,
+  "department": "Dermatology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-17T00:00:00Z"
+  },
+  "result": "108.6",
+  "numeric_result": 108.6,
+  "unit": "mg/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "routine",
+   "urgent"
+  ],
+  "fasting": true,
+  "reviewed_by": "Revathi Pillai"
+ },
+ {
+  "patient_id": 188,
+  "department": "Orthopedics",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-09-02T00:00:00Z"
+  },
+  "result": "174.5",
+  "numeric_result": 174.5,
+  "unit": "mg/dL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "routine",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 133,
+  "department": "Cardiology",
+  "test_name": "Cholesterol",
+  "test_date": {
+   "$date": "2026-07-02T00:00:00Z"
+  },
+  "result": "225.4",
+  "numeric_result": 225.4,
+  "unit": "mg/dL",
+  "clinical_note": "Needs dietary changes",
+  "tags": [
+   "lab",
+   "fasting"
+  ],
+  "fasting": true,
+  "reviewed_by": "Karthik Subramanian"
+ },
+ {
+  "patient_id": 298,
+  "department": "Cardiology",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-07-18T00:00:00Z"
+  },
+  "result": "1.8",
+  "numeric_result": 1.8,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "follow-up",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 247,
+  "department": "Cardiology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-07-23T00:00:00Z"
+  },
+  "result": "13.1",
+  "numeric_result": 13.1,
+  "unit": "g/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "repeat"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 276,
+  "department": "Orthopedics",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-10-20T00:00:00Z"
+  },
+  "result": "157.1",
+  "numeric_result": 157.1,
+  "unit": "mmHg",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "urgent",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 190,
+  "department": "Neurology",
+  "test_name": "Hemoglobin",
+  "test_date": {
+   "$date": "2026-08-10T00:00:00Z"
+  },
+  "result": "15.6",
+  "numeric_result": 15.6,
+  "unit": "g/dL",
+  "clinical_note": "Patient reports mild symptoms",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 26,
+  "department": "General Medicine",
+  "test_name": "Creatinine",
+  "test_date": {
+   "$date": "2026-09-13T00:00:00Z"
+  },
+  "result": "0.9",
+  "numeric_result": 0.9,
+  "unit": "mg/dL",
+  "clinical_note": "Medication adjusted",
+  "tags": [
+   "lab",
+   "follow-up"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 291,
+  "department": "Neurology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-07-14T00:00:00Z"
+  },
+  "result": "179.6",
+  "numeric_result": 179.6,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "routine"
+  ],
+  "fasting": false
+ },
+ {
+  "patient_id": 186,
+  "department": "Dermatology",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-08-12T00:00:00Z"
+  },
+  "result": "162.2",
+  "numeric_result": 162.2,
+  "unit": "mmHg",
+  "clinical_note": "Routine follow-up",
+  "tags": [
+   "lab",
+   "routine"
+  ]
+ },
+ {
+  "patient_id": 125,
+  "department": "Orthopedics",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-09-04T00:00:00Z"
+  },
+  "result": "96.8",
+  "numeric_result": 96.8,
+  "unit": "mg/dL",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "repeat",
+   "urgent"
+  ]
+ },
+ {
+  "patient_id": 36,
+  "department": "Neurology",
+  "test_name": "Blood Glucose",
+  "test_date": {
+   "$date": "2026-10-26T00:00:00Z"
+  },
+  "result": "84.2",
+  "numeric_result": 84.2,
+  "unit": "mg/dL",
+  "clinical_note": "Repeat test advised",
+  "tags": [
+   "lab",
+   "follow-up",
+   "urgent"
+  ],
+  "fasting": true
+ },
+ {
+  "patient_id": 208,
+  "department": "General Medicine",
+  "test_name": "Blood Pressure (Systolic)",
+  "test_date": {
+   "$date": "2026-07-18T00:00:00Z"
+  },
+  "result": "118.3",
+  "numeric_result": 118.3,
+  "unit": "mmHg",
+  "clinical_note": "No complaints this visit",
+  "tags": [
+   "lab",
+   "fasting"
+  ]
+ },
+ {
+  "patient_id": 124,
+  "department": "Neurology",
+  "test_name": "Vitamin D",
+  "test_date": {
+   "$date": "2026-08-27T00:00:00Z"
+  },
+  "result": "49.6",
+  "numeric_result": 49.6,
+  "unit": "ng/mL",
+  "clinical_note": "Values within expected range",
+  "tags": [
+   "lab",
+   "follow-up"
+  ]
+ }
+]
